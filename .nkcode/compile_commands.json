@@ -1,0 +1,3 @@
+[
+  {"directory": "D:\\ENSPY\\L1\\ANI-1071__GAP\\Projet1\\Dev_game\\tests", "arguments": ["C:/Users/ZanEx/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/x86_64-w64-mingw32-clang++.exe", "-std=c++17", "-ID:\\ENSPY\\L1\\ANI-1071__GAP\\Projet1\\Dev_game\\regles\\include", "-c", "D:/ENSPY/L1/ANI-1071__GAP/Projet1/Dev_game/tests/src/main.cpp"], "file": "D:/ENSPY/L1/ANI-1071__GAP/Projet1/Dev_game/tests/src/main.cpp"}
+]
