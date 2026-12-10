@@ -1,4 +1,4 @@
-# NOM DU JEU:
+# NOM DU JEU: **ZERO_/_NDEM**
 ## THEME: 
     La course de motos sur la piste rouge
 ## BUT:
@@ -14,4 +14,7 @@
     Le joueur perd s'il manque une balise ou tombe trois fois.
 ## CONTRAINTE: « on ne voit qu'autour du joueur ».
 
-Comment mon jeu la respecte: 
+## **Comment mon jeu la respecte:** 
+Dans la classe **Moto**, il y'aura la sous classe **joueur**. Les coordonees du joueur sont dynamique mais le point de vue sera fixe a un point dans le 'joueur'. Ainsi, le joueur sera suivi constament. Le field of view (viewport) sera donc fixe et centre sur le joueur et en dimensionnant le viewport autour du joueur avec faible perimetre.
+
+La camera sera toujours a (x,y) distance fixe d'un point du joueur (un point dans le skin du joueur).
