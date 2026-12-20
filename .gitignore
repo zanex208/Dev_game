@@ -7,7 +7,8 @@ pyrightconfig.json
 # Artefacts de build et caches Jenga
 Build/
 .jenga/
-
+.nkcode/
+logs/
 # Python
 __pycache__/
 *.py[cod]

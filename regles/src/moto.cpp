@@ -12,8 +12,8 @@ void Moto::balisePassee(int nBalise)
 void Moto::accelerer()
 {
     vitesse += ACCELERATION;
-    if(vitesse > 80)
-        vitesse = 80;
+    if(vitesse > vitesseMax)
+        vitesse = vitesseMax;
 }
 void Moto::freiner()
 {
@@ -23,7 +23,7 @@ void Moto::freiner()
     
     
 }
-void Moto::avance()
+void Moto::avancer()
 {
     enMouvement = true;
     accelerer();
@@ -33,7 +33,7 @@ void Moto::avance()
 void Moto::reculer()
 {
     enMouvement = true;
-    accelerer();
+    freiner();
     if(y < vitesse)
         y = 0;
     else
@@ -61,7 +61,7 @@ void Moto::chute()
 {
     --vie;
     if(vie == 0)
-        perdu = false;
+        perdu = true;
 
 }
 
@@ -73,4 +73,33 @@ void Moto::sauter()
 void Moto::atterir()
 {
     auSol = true;
+}
+
+int Moto::getX()
+{
+    return x;
+}
+int Moto::getY()
+{
+    return y;
+}
+int Moto::getVitesse()
+{
+    return vitesse;
+}
+int Moto::getVie()
+{
+    return vie;
+}
+bool Moto::getPerdu()
+{
+    return perdu;
+}
+bool Moto::getAuSol()
+{
+    return auSol;
+}
+int Moto::getBalise()
+{
+    return balise;
 }

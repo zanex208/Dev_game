@@ -1,12 +1,9 @@
 #ifndef __BOSSE__
     #define __BOSSE__
     /*Zone déclenchant un saut vertical, définissant la durée de vol.*/
-    class Bosse
+    struct Bosse
     {
-        public:
-            Bosse() = default;
-        private:
-            float duree;
+        int x, y;
     };
 
 
